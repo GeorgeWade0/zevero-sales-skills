@@ -1,6 +1,6 @@
 # Zevero sales context
 
-Last reviewed: 2026-11-05 · Owner: George Wade (CCO) · Next review: 2027-02
+Last reviewed: 2026-11-30 · Owner: George Wade (CCO) · Next review: 2027-02
 
 Facts compiled from Notion, Google Drive, HubSpot aggregates and Granola call notes. Every fact has a source tag:
 - **N** = Notion
@@ -26,6 +26,8 @@ Facts compiled from Notion, Google Drive, HubSpot aggregates and Granola call no
    - Japan Energy Conservation Law report
    - Full LCA
    - FLAG methodology
+   - Importing pre-calculated emissions totals from another tool: on the roadmap, not live yet (G, Nov 2026)
+   - The new PCF tool: launch planned for the week of 11 January 2027, cradle-to-gate only at launch; cradle-to-grave depends on the partner's roadmap (G, Nov 2026)
 
    Never mention Briink or AI drafting of disclosure reports to customers. (N: Ask Zevero Resources; N: Platform Manual)
 5. **Security answers:** send customers to the Trust Centre (trust.zevero.earth). For RFPs, use only approved answers from the Technical Sales FAQ (EN/JP). Check certification status live in Vanta. Never answer from memory. (N: Technical Sales FAQ)
@@ -90,7 +92,7 @@ Facts compiled from Notion, Google Drive, HubSpot aggregates and Granola call no
 5. Moving from one-off reporting to ongoing management.
 6. A new sustainability hire.
 7. Investor ESG pressure.
-8. Regulation: SECR, CBAM for exporters, CSRD preparation.
+8. Regulation: SECR, CBAM for exporters, CSRD preparation, ESOS, Carbon Reduction Plans for UK public-sector contracts, NHS supplier requirements from 2028. (G, Nov 2026)
 9. **Japan:**
    - TCFD
    - GX League
@@ -173,6 +175,10 @@ Source: N: Competitor Battle Cards v2, March 2026. Greenly bought Normative in S
 - Carbon Responsible
 - Incumbent consultants and auditors
 - In-house builds
+- Zero Carbon Forum (UK hospitality; won on an existing relationship and a staff training offer) (HS, Nov 2026)
+- ESGpedia with the DBS ESG Ready Programme (Singapore; won on faster follow-up) (G, Nov 2026)
+
+**Incumbents seen on recent UK calls** (G, Nov 2026): Normative (now Greenly) customers reviewing after the acquisition, Circulera, Greenmark, SmartCarbon / Eventsmart, and consultants sending Excel templates once a year.
 
 ## 6. Pricing and packaging
 
