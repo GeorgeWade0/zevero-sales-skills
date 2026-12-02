@@ -30,6 +30,7 @@ If unclear, ask one question: "Are you requesting the contract, or setting it up
   - No: set up a call first ("Renewal call guide" in Notion).
   - Blank: ask Hemakshi in the request.
 - **Timing.** Request the contract 8 weeks out. Hemakshi posts it within 3 working days. It goes to the client 6 weeks out at the latest.
+- **No free months.** Free months are for new signatures only, never renewals. If a request asks for them, flag it in the request.
 - **One thread per renewal** in #renewals. Post the request as a reply in that renewal's thread, never as a new message.
 
 ## Part 1. Build the request (renewal or delivery owner)
@@ -58,8 +59,7 @@ Every request has these fields. Fill what you can, mark what you computed, and a
 | Term | 12, 24 or 36 months. |
 | Billing | Annually, upfront for the full term, or other. Anything unusual goes in Billing notes. |
 | Start date | Default: the day after the current Contract End Date. |
-| Free months | Number, if any. Blank means none. |
-| New end date | Start + term + free months − 1 day. Show the sum. |
+| New end date | Start + term − 1 day. Show the sum. |
 | Auto-renews | Yes, No or Unknown, and the next step that follows from it. |
 | Renewal owner | From the £10k rule. |
 | Billing notes | Anything finance must know before invoicing. |
@@ -89,7 +89,7 @@ Billing contact / PO: <…>
 Products: <Product> (<plan>)
 Price: <current> → <new> per year (+<x>%)<, reason if not 5%>
 Term: <n> months, billed <frequency>
-Dates: <start> to <end><, includes n free months>
+Dates: <start> to <end>
 Auto-renews: <Yes / No / Unknown> → <renewal notice email / call first / please confirm>
 Renewal owner: <name> (<under / over> £10k)
 Billing notes: <…>
@@ -132,13 +132,11 @@ Show one confirmation table (Object | Field | Current | New) covering:
 
 Write only after the user approves, with `manage_crm_objects` (`createRequest` for line items associated to the deal, `updateRequest` for deal fields). Existing line items from last year: ask before removing any.
 
-If free months apply, the line item term stays the paid term (for example `P12M`). The free months go in Comments to buyer and in the contract end date. The quote shows the paid term's dates on the product card, so Comments to buyer must state the free months and the final end date.
-
 ### 4. Draft the quote text
 
 Give the user the text for the quote wizard:
 
-- **Comments to buyer**: one or two plain sentences. For example: "Your renewal of Zevero Leading for 12 months from 5 February 2027, including 2 months free." Add a billing exception if there is one ("Invoiced in two halves, February and August").
+- **Comments to buyer**: one or two plain sentences. For example: "Your renewal of Zevero Leading for 12 months from 5 February 2027." Add a billing exception if there is one ("Invoiced in two halves, February and August").
 - **Purchase terms**: only if the request has special terms.
 
 ### 5. Make the quote
