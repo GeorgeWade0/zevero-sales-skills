@@ -29,7 +29,7 @@
         "hubspot-post-meeting-update", "follow-up-48h", "meddpicc-scorecard", "deal-review",
         "deal-advance-gap", "stakeholder-map", "champion-coach", "economic-buyer", "demo-narrative",
         "handle-objection", "battle-card", "deal-value-calc", "value-follow-up-pdf", "sales-proposal",
-        "close-plan", "mutual-action-plan", "negotiation-concession-planner", "rfp-responder",
+        "close-plan", "renewal-request", "mutual-action-plan", "negotiation-concession-planner", "rfp-responder",
         "trust-pack", "buyer-roleplay"
       ]
     },
@@ -39,9 +39,19 @@
       "description": "For account managers and customer success: account context and plans, health checks and QBRs, renewals, churn saves, expansion and references.",
       "skills": [
         "account-context", "account-plan", "account-health", "customer-health", "qbr",
-        "renewal-radar", "renewal-risk", "churn-save", "expansion-whitespace", "value-realization",
+        "renewal-radar", "renewal-request", "renewal-risk", "churn-save", "expansion-whitespace", "value-realization",
         "reference-ask", "proof-story", "account-handoff", "client-escalation", "call-summary",
         "hubspot-post-meeting-update", "follow-up-48h", "value-follow-up-pdf"
+      ]
+    },
+    {
+      "name": "zevero-renewals-en",
+      "displayName": "Zevero Renewals (English)",
+      "description": "For everyone who works on renewals, in sales, customer success, delivery or finance: request a renewal contract in one standard format without HubSpot access, set the renewal up in HubSpot, see what is due, spot accounts at risk, save them and close them correctly.",
+      "skills": [
+        "renewal-request", "renewal-radar", "renewal-risk", "churn-save", "account-context",
+        "account-health", "customer-health", "value-realization", "expansion-whitespace", "qbr",
+        "call-summary", "follow-up-48h", "hubspot-post-meeting-update", "crm-hygiene-check", "contract-dates-weekly"
       ]
     },
     {
@@ -52,7 +62,7 @@
         "commercial-pulse", "pipeline-review", "team-pipeline", "forecast", "forecast-call",
         "rep-context", "deal-red-flags", "sales-call-review", "win-loss-review",
         "sales-pipeline-coverage-modeling", "deal-slip-scenario", "deal-desk", "discount-exception",
-        "crm-hygiene-check", "weekly-contact-enrichment", "hubspot-contact-name-cleanup", "hubspot-database-review", "rep-ramp"
+        "crm-hygiene-check", "contract-dates-weekly", "weekly-contact-enrichment", "hubspot-contact-name-cleanup", "hubspot-database-review", "rep-ramp"
       ]
     }
   ],
