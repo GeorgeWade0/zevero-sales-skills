@@ -4,6 +4,9 @@ One line per change a rep would notice. Newest first. Format: `- [skill] what ch
 
 ## Unreleased
 
+- [contract-dates-weekly] New: weekly job that fills Contract End Date from the signing date, line item term and Free months (HubSpot workflow stamps Contract Start Date on quote signature), and reports gaps to George in Slack (@GeorgeWade0)
+- New kit `zevero-renewals-en`: renewal-request plus the renewal, account health and churn-save skills in one plugin, for sales, customer success, delivery and finance (@GeorgeWade0)
+- [renewal-request] New: turns a renewal into one complete #renewals request (no HubSpot access needed), then sets up the renewal deal in HubSpot with line items, dates, billing notes and auto-renewal, and closes it correctly after signing (@GeorgeWade0)
 - [hubspot-contact-name-cleanup] New: weekly clean-up that fills missing names, company and job title on contacts the HubSpot Sales extension auto-creates, using the email signatures on the record, and fixes romaji or junk last names (@GeorgeWade0)
 - [hubspot-contact-name-cleanup] Shared inboxes now get a readable name ("環境政策課 ご担当者", "ESG Compliance") instead of showing the email address; placeholder names like "ご担当者" are tidied into that format (@GeorgeWade0)
 - [hubspot-database-review] New: monthly review of all HubSpot contacts that lists removal candidates with reasons in a Google Sheet and recommends the top three fixes (@GeorgeWade0)
