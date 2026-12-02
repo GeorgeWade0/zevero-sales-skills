@@ -4,6 +4,7 @@ One line per change a rep would notice. Newest first. Format: `- [skill] what ch
 
 ## Unreleased
 
+- [renewal-request] Free months removed: they apply to new signatures only, and a renewal request that asks for them is flagged (@GeorgeWade0)
 - [contract-dates-weekly] New: weekly job that fills Contract End Date from the signing date, line item term and Free months (HubSpot workflow stamps Contract Start Date on quote signature), and reports gaps to George in Slack (@GeorgeWade0)
 - New kit `zevero-renewals-en`: renewal-request plus the renewal, account health and churn-save skills in one plugin, for sales, customer success, delivery and finance (@GeorgeWade0)
 - [renewal-request] New: turns a renewal into one complete #renewals request (no HubSpot access needed), then sets up the renewal deal in HubSpot with line items, dates, billing notes and auto-renewal, and closes it correctly after signing (@GeorgeWade0)
